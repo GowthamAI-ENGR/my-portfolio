@@ -30,6 +30,12 @@
     ],
     projects: [
       {
+        name: 'AI-Powered RAG Knowledge Assistant',
+        type: 'Generative AI / RAG',
+        stack: 'Python, FastAPI, Streamlit, LangChain, Sentence Transformers, FAISS, Ollama, MySQL',
+        description: 'A full-stack Retrieval-Augmented Generation app that lets users upload PDF, DOCX, and TXT documents and chat with an Llama 3.2 assistant that answers from their content with source and page citations.'
+      },
+      {
         name: 'Maternal Health Risk Prediction',
         type: 'Machine Learning',
         stack: 'Python, scikit-learn, Streamlit',
@@ -94,11 +100,17 @@
 
     // Projects overview
     if (includesAny(raw, ['projects', 'built', 'build', 'portfolio work', 'playground', 'showcase'])) {
-      return 'Gowtham has built 3 featured ML projects:\n\n' +
-        '1. Maternal Health Risk Prediction - ML healthcare app predicting pregnancy-related risk levels (Python, scikit-learn, Streamlit).\n' +
-        '2. Crop Recommendation System - recommends crops from soil & climate data (Python, Random Forest, Streamlit).\n' +
-        '3. Movie Recommendation System - helps users discover movies from viewing patterns (Python, ML, Streamlit).\n\n' +
+      return 'Gowtham has built 4 featured ML & AI projects:\n\n' +
+        '1. AI-Powered RAG Knowledge Assistant - chat with your documents using RAG, Llama 3.2, and FAISS (Python, FastAPI, Streamlit, LangChain).\n' +
+        '2. Maternal Health Risk Prediction - ML healthcare app predicting pregnancy-related risk levels (Python, scikit-learn, Streamlit).\n' +
+        '3. Crop Recommendation System - recommends crops from soil & climate data (Python, Random Forest, Streamlit).\n' +
+        '4. Movie Recommendation System - helps users discover movies from viewing patterns (Python, ML, Streamlit).\n\n' +
         'Ask me about any of them for more detail!';
+    }
+
+    // RAG / document assistant project
+    if (includesAny(raw, ['rag', 'retrieval', 'knowledge assistant', 'chat with', 'document', 'docx', 'chatbot', 'faiss', 'ollama', 'llama'])) {
+      return 'The AI-Powered RAG Knowledge Assistant is a full-stack Generative AI app built on Retrieval-Augmented Generation. It lets users upload PDF, DOCX, and TXT documents, runs semantic search over vector embeddings with FAISS, and uses Llama 3.2 via Ollama to answer questions with source and page citations. It also includes conversation history, JWT authentication with user-specific document isolation, and an admin dashboard. Stack: Python, FastAPI, Streamlit, LangChain, Hugging Face, Sentence Transformers, FAISS, Ollama, MySQL, and SQLAlchemy. The GitHub repo is linked in the Projects section.';
     }
 
     // Healthcare project
