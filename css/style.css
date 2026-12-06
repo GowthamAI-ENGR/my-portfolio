@@ -807,6 +807,21 @@ width: 0;
   opacity: 1;
 }
 
+.project-image-inner--media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+}
+
+.project-image-inner--media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
 .project-badge {
   position: absolute;
   top: 12px;
@@ -1592,7 +1607,7 @@ width: 11px;
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .projects-grid .project-card:last-child {
+  .projects-grid .project-card:last-child:nth-child(odd) {
     grid-column: span 2;
     max-width: 50%;
     margin: 0 auto;
